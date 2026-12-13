@@ -5,7 +5,7 @@ Small desktop app for browsing Minecraft player statistics from a world save.
 ## What it does
 - Reads `UUID.json` stat files from the `stats/` directory.
 - Resolves player nicknames through the Mojang API.
-- Shows per-category tables, top records, and per-player detail windows.
+- Shows per-category tables, top records, and per-statistic detail windows, with formatted time and distance.
 
 ## Project structure
 - `src/main/java/com/wt/mse/services` - loading, parsing, formatting, and orchestration logic.
